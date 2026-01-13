@@ -1,0 +1,51 @@
+.back{
+    text-align: center;
+    background-color: #f8fafc;
+    color: #134e4a;
+    font-size: large;
+}
+table{
+    text-align: center;
+}
+.body{
+    text-align: center;
+}
+.header{
+    background-color: #ccfbf1;
+    color: #14766e;
+}
+.option{
+    background-color: #e0f2fe;
+}
+a{
+    text-decoration-line: none;
+    color:#5096b9;
+}
+a:hover{
+    background-color: #0c7ec0;
+    color: white;
+}
+.footer{
+    background-color: #0f766e;
+    color: #fff;
+}
+.button{
+    background-color: #3bb5b5;
+    width: 120px;
+    height: 30px;
+    color: #fff;
+    font-size: larger;
+    font-weight: 400;
+}
+select:focus{
+    background-color: #ecfeff;
+}
+button:hover{
+    background-color: #0f766e;
+}
+input:focus{
+    background-color: #ecfeff;
+}
+label{
+    font-weight: 600;
+}
